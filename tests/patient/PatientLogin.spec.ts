@@ -1,6 +1,6 @@
 import {test, expect} from '@playwright/test';
-import {PatientLoginPage} from "../pages/PatientLoginPage.ts";
-import {envConfig} from "../utils/envConfig.ts";
+import {PatientLoginPage} from "../../pages/patient/PatientLoginPage";
+import {envConfig} from "../../utils/envConfig";
 
 /**
  * IMPORTANT NOTE:
@@ -46,7 +46,7 @@ test('Patient Login with valid credentials', async({page})=>{
     
     // STEP 6: Check result
     const currentUrl = page.url();
-    const pageContent = await page.textContent();
+    const pageContent = await page.textContent('body');
     
     console.log("Final URL:", currentUrl);
     console.log("Patient Email:", envConfig.patientEmail);

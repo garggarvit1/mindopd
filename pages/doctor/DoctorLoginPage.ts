@@ -1,5 +1,5 @@
 // Import LoginLocators which contains all the selectors (locations) of elements on the login page
-import {LoginLocators} from "../locators/DoctorLoginLocators.ts";
+import {LoginLocators} from "../../locators/DoctorLoginLocators.ts";
 // Import Page class from Playwright - this allows us to interact with browser pages
 import {Page} from "@playwright/test";
 

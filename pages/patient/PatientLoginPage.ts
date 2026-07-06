@@ -1,6 +1,6 @@
-import {PatientLoginLocators} from "../locators/PatientLoginLocators.ts";
+import {PatientLoginLocators} from "../../locators/PatientLoginLocators.ts";
 import {Page} from "@playwright/test";
-import {envConfig} from "../utils/envConfig.ts";
+import {envConfig} from "../../utils/envConfig.ts";
 
 export class PatientLoginPage {
     
